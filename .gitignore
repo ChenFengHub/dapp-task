@@ -1,0 +1,21 @@
+# 二进制文件
+bin/
+dist/
+
+# 依赖管理
+vendor/
+go.sum
+
+# 测试文件
+*.test
+coverage.txt
+
+# 环境文件
+.env
+.vscode/
+launch.json
+
+--debug_bin*
+
+# Debug binary files
+__debug_bin*
